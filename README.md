@@ -3,7 +3,7 @@ My first repository
 
 # 🎬 My Favorite Movies & Shows
 
-Here are a few of my all-time favorites — movies and a show that I can watch over and over:
+Here are a few of my all-time favorite movies and a show that I can watch over and over:
 
 1. **Ford v Ferrari**  
 2. **Saving Private Ryan**  
